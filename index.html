@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Scoreboard Cerdas Cermat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🏆 Scoreboard Cerdas Cermat</h1>
+
+<h2>Babak 1 (Soal Wajib)</h2>
+<table class="babak" id="babak1">
+  <thead>
+    <tr>
+      <th>Tim</th>
+      <th>1</th><th>2</th><th>3</th><th>4</th><th>5</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- ulangi tim A-F -->
+    <tr><td>A</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>B</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>C</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>D</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>E</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>F</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>G</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>H</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+  </tbody>
+</table>
+<button onclick="hitungBabak('babak1')">Update Babak 1</button>
+
+<h2>Babak 2 (Rebutan)</h2>
+<table class="babak" id="babak2">
+  <thead>
+    <tr>
+      <th>Tim</th>
+      <th>1</th><th>2</th><th>3</th><th>4</th><th>5</th>
+      <th>6</th><th>7</th><th>8</th><th>9</th><th>10</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- ulangi tim A-F -->
+    <tr><td>A</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>B</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>C</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>D</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>E</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>F</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>G</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>H</td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+  </tbody>
+</table>
+<button onclick="hitungBabak('babak2')">Update Babak 2</button>
+
+<h2>Babak 3 (Soal Resiko)</h2>
+<table class="babak" id="babak3">
+  <thead>
+    <tr>
+      <th>Tim</th>
+      <th>100</th>
+      <th>200</th>
+      <th>300</th>
+      <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>A</td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>B</td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>C</td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>D</td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>E</td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>F</td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>G</td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+    <tr><td>H</td><td><input></td><td><input></td><td><input></td><td class="subtotal">0</td></tr>
+  </tbody>
+</table>
+<button onclick="hitungBabak('babak3')">Update Babak 3</button>
+
+<h2>Total Skor</h2>
+<table id="totalTable">
+  <tr><th>Tim</th><th>Total</th></tr>
+  <tr><td>A</td><td class="total">0</td></tr>
+  <tr><td>B</td><td class="total">0</td></tr>
+  <tr><td>C</td><td class="total">0</td></tr>
+  <tr><td>D</td><td class="total">0</td></tr>
+  <tr><td>E</td><td class="total">0</td></tr>
+  <tr><td>F</td><td class="total">0</td></tr>
+  <tr><td>G</td><td class="total">0</td></tr>
+  <tr><td>H</td><td class="total">0</td></tr>
+</table>
+
+<button onclick="hitungTotalAkhir()">Update Total Akhir</button>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
